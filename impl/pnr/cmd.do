@@ -1,0 +1,12 @@
+-d /home/myy/usb/usb/impl/gwsynthesis/usb.vg
+-p GW5A-25A-UBGA324-1
+-pn GW5A-LV25UG324ES
+-cst /home/myy/usb/usb/src/usb.cst
+-cfg /home/myy/usb/usb/impl/pnr/device.cfg
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-correct_hold 1
+-route_maxfan 23

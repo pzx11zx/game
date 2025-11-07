@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW5A-25A" package="UBGA324" speed="1" partNumber="GW5A-LV25UG324ES"/>
+    <FileList>
+        <File path="/home/myy/usb/usb/src/gowin_pll/gowin_pll.v" type="verilog"/>
+        <File path="/home/myy/usb/usb/src/main.sv" type="verilog"/>
+        <File path="/home/myy/usb/usb/src/uart.sv" type="verilog"/>
+        <File path="/home/myy/usb/usb/src/usb2_0_softphy/usb2_0_softphy.v" type="verilog"/>
+        <File path="/home/myy/usb/usb/src/usb_desc.sv" type="verilog"/>
+        <File path="/home/myy/usb/usb/src/usb_device_controller/usb_device_controller.v" type="verilog"/>
+        <File path="/home/myy/usb/usb/src/usb_pll/usb_pll.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="/home/myy/usb/usb/impl/gwsynthesis/usb.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="top_module" value="main"/>
+        <Option type="verilog_language" value="sysv-2017"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

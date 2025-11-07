@@ -1,0 +1,80 @@
+[
+ {
+  "InstFile" : "/home/myy/usb/usb/src/main.sv",
+  "InstLine" : 1,
+  "InstName" : "main",
+  "ModuleFile" : "/home/myy/usb/usb/src/main.sv",
+  "ModuleLine" : 1,
+  "ModuleName" : "main",
+  "SubInsts" : [
+   {
+    "InstFile" : "/home/myy/usb/usb/src/main.sv",
+    "InstLine" : 113,
+    "InstName" : "Gowin_PLL",
+    "ModuleFile" : "/home/myy/usb/usb/src/gowin_pll/gowin_pll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL"
+   },
+   {
+    "InstFile" : "/home/myy/usb/usb/src/main.sv",
+    "InstLine" : 118,
+    "InstName" : "usb_PLL",
+    "ModuleFile" : "/home/myy/usb/usb/src/usb_pll/usb_pll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "usb_PLL"
+   },
+   {
+    "InstFile" : "/home/myy/usb/usb/src/main.sv",
+    "InstLine" : 136,
+    "InstName" : "u_uart",
+    "ModuleFile" : "/home/myy/usb/usb/src/uart.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "uart"
+   },
+   {
+    "InstFile" : "/home/myy/usb/usb/src/main.sv",
+    "InstLine" : 152,
+    "InstName" : "u_usb_device_controller_top",
+    "ModuleFile" : "/home/myy/usb/usb/src/usb_device_controller/usb_device_controller.v",
+    "ModuleLine" : 6792,
+    "ModuleName" : "USB_Device_Controller_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "/home/myy/usb/usb/src/usb_device_controller/usb_device_controller.v",
+      "InstLine" : 6923,
+      "InstName" : "u_usb_device_controller",
+      "ModuleFile" : "/home/myy/usb/usb/src/usb_device_controller/usb_device_controller.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "~usb_device_controller.USB_Device_Controller_Top"
+     }
+    ]
+   },
+   {
+    "InstFile" : "/home/myy/usb/usb/src/main.sv",
+    "InstLine" : 219,
+    "InstName" : "usb_desc",
+    "ModuleFile" : "/home/myy/usb/usb/src/usb_desc.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "usb_desc"
+   },
+   {
+    "InstFile" : "/home/myy/usb/usb/src/main.sv",
+    "InstLine" : 245,
+    "InstName" : "u_USB_SoftPHY_Top",
+    "ModuleFile" : "/home/myy/usb/usb/src/usb2_0_softphy/usb2_0_softphy.v",
+    "ModuleLine" : 4648,
+    "ModuleName" : "USB2_0_SoftPHY_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "/home/myy/usb/usb/src/usb2_0_softphy/usb2_0_softphy.v",
+      "InstLine" : 4721,
+      "InstName" : "usb2_0_softphy",
+      "ModuleFile" : "/home/myy/usb/usb/src/usb2_0_softphy/usb2_0_softphy.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "~usb2_0_softphy.USB2_0_SoftPHY_Top"
+     }
+    ]
+   }
+  ]
+ }
+]

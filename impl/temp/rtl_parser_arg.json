@@ -1,0 +1,41 @@
+{
+ "Device" : "GW5A-25A",
+ "Files" : [
+  {
+   "Path" : "/home/myy/usb/usb/src/gowin_pll/gowin_pll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/myy/usb/usb/src/main.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/myy/usb/usb/src/uart.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/myy/usb/usb/src/usb2_0_softphy/usb2_0_softphy.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/myy/usb/usb/src/usb_desc.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/myy/usb/usb/src/usb_device_controller/usb_device_controller.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/myy/usb/usb/src/usb_pll/usb_pll.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "/home/myy/usb/usb/impl/temp/rtl_parser.result",
+ "Top" : "main",
+ "VerilogStd" : "sysv",
+ "VhdlStd" : "vhdl_93"
+}

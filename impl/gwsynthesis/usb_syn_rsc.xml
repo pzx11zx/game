@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="main" Register="16" Lut="13">
+ <SubModule name="Gowin_PLL"/>
+ <SubModule name="usb_PLL"/>
+ <SubModule name="u_uart" Register="68" Alu="31" Lut="315" MULT12X12="1"/>
+ <SubModule name="u_usb_device_controller_top" Register="488" Alu="107" Lut="1473"/>
+ <SubModule name="usb_desc" Lut="438"/>
+ <SubModule name="u_USB_SoftPHY_Top" Register="430" Alu="14" Lut="989" Bsram="2"/>
+</Module>

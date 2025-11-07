@@ -1,0 +1,17 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25UG324ES">gw5a25a-006</Device>
+    <FileList>
+        <File path="src/gowin_pll/gowin_pll.v" type="file.verilog" enable="1"/>
+        <File path="src/main.sv" type="file.verilog" enable="1"/>
+        <File path="src/uart.sv" type="file.verilog" enable="1"/>
+        <File path="src/usb2_0_softphy/usb2_0_softphy.v" type="file.verilog" enable="1"/>
+        <File path="src/usb_desc.sv" type="file.verilog" enable="1"/>
+        <File path="src/usb_device_controller/usb_device_controller.v" type="file.verilog" enable="1"/>
+        <File path="src/usb_pll/usb_pll.v" type="file.verilog" enable="1"/>
+        <File path="src/usb.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>
